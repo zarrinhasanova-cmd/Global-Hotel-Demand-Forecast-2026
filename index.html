@@ -1,0 +1,1198 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;DeepL — Global Hotel Demand Forecast 2026&lt;/title&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">* { margin: 0; padding: 0; box-sizing: border-box; }</p>
+<p class="p2"><br></p>
+<p class="p1">body {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-family: 'Segoe UI', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #0A1628;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #FFFFFF;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>overflow: hidden;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.presentation { width: 100vw; height: 100vh; position: relative; }</p>
+<p class="p2"><br></p>
+<p class="p1">.slide {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>top: 0; left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 40px 56px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>flex-direction: column;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.slide.active { display: flex; }</p>
+<p class="p2"><br></p>
+<p class="p1">.bg-dark<span class="Apple-converted-space">  </span>{ background: #0A1628; }</p>
+<p class="p1">.bg-light { background: #EBF4FF; color: #0A1628; }</p>
+<p class="p1">.bg-mid <span class="Apple-converted-space">  </span>{ background: #0D2040; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* NAV */</p>
+<p class="p1">.nav {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>bottom: 24px; left: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>transform: translateX(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: flex; align-items: center; gap: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>z-index: 999;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(10,22,40,0.9);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 9px 22px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 1px solid rgba(0,197,102,0.3);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.nav button {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #00C566; color: #0A1628;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: none; padding: 7px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 20px; cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 700; font-size: 13px;</p>
+<p class="p1">}</p>
+<p class="p1">.nav button:hover { background: #00e077; }</p>
+<p class="p1">.nav button:disabled { background: #2a3f5f; color: #6b7fa3; cursor: not-allowed; }</p>
+<p class="p1">.slide-counter { color: #8fa8c8; font-size: 12px; font-weight: 600; min-width: 55px; text-align: center; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* BADGE */</p>
+<p class="p1">.badge-internal {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: absolute; top: 20px; right: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(0,197,102,0.12);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 1px solid #00C566; color: #00C566;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 3px 12px; border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 11px; font-weight: 700; letter-spacing: 1px;</p>
+<p class="p1">}</p>
+<p class="p1">.badge-internal.dark-badge { background: rgba(0,197,102,0.1); color: #006633; border-color: #00C566; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* TYPOGRAPHY */</p>
+<p class="p1">.label {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 10px; font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>letter-spacing: 2px; text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #00C566; margin-bottom: 8px;</p>
+<p class="p1">}</p>
+<p class="p1">.label.dk { color: #00C566; }</p>
+<p class="p2"><br></p>
+<p class="p1">h1 { font-size: 48px; font-weight: 800; line-height: 1.1; }</p>
+<p class="p1">h2 { font-size: 32px; font-weight: 700; line-height: 1.2; margin-bottom: 6px; }</p>
+<p class="p1">h2.dk { color: #0A1628; }</p>
+<p class="p1">h3 { font-size: 17px; font-weight: 700; margin-bottom: 5px; }</p>
+<p class="p1">p { font-size: 13px; line-height: 1.6; }</p>
+<p class="p2"><br></p>
+<p class="p1">.subtitle { font-size: 16px; color: #8fa8c8; margin-top: 6px; line-height: 1.5; }</p>
+<p class="p1">.subtitle.dk { color: #4a6080; }</p>
+<p class="p2"><br></p>
+<p class="p1">.divider { width: 44px; height: 3px; background: #00C566; border-radius: 2px; margin: 10px 0; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* STAT CARDS */</p>
+<p class="p1">.stat-grid { display: grid; gap: 14px; margin-top: 18px; }</p>
+<p class="p1">.stat-grid-4 { grid-template-columns: repeat(4,1fr); }</p>
+<p class="p1">.stat-grid-3 { grid-template-columns: repeat(3,1fr); }</p>
+<p class="p1">.stat-grid-2 { grid-template-columns: repeat(2,1fr); }</p>
+<p class="p2"><br></p>
+<p class="p1">.stat-card {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(255,255,255,0.06);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 1px solid rgba(255,255,255,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 12px; padding: 20px 16px; text-align: center;</p>
+<p class="p1">}</p>
+<p class="p1">.stat-card.green { border-color: #00C566; background: rgba(0,197,102,0.08); }</p>
+<p class="p1">.stat-card.light { background: #FFFFFF; border-color: #d0dff0; }</p>
+<p class="p1">.stat-card.highlight { background: rgba(0,197,102,0.15); border-color: #00C566; }</p>
+<p class="p2"><br></p>
+<p class="p1">.stat-num { font-size: 30px; font-weight: 800; color: #00C566; line-height: 1; margin-bottom: 6px; }</p>
+<p class="p1">.stat-num.wh { color: #FFFFFF; }</p>
+<p class="p1">.stat-num.dk { color: #0A1628; }</p>
+<p class="p1">.stat-num.or { color: #ffa032; }</p>
+<p class="p1">.stat-num.pu { color: #7B68EE; }</p>
+<p class="p2"><br></p>
+<p class="p1">.stat-label { font-size: 11px; color: #8fa8c8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }</p>
+<p class="p1">.stat-label.dk { color: #4a6080; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* TABLE */</p>
+<p class="p1">table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 12px; }</p>
+<p class="p1">th { background: rgba(0,197,102,0.15); color: #00C566; padding: 8px 12px; text-align: left; font-weight: 700; font-size: 10px; letter-spacing: 0.5px; text-transform: uppercase; }</p>
+<p class="p1">td { padding: 8px 12px; border-bottom: 1px solid rgba(255,255,255,0.07); color: #d0dff0; }</p>
+<p class="p1">tr:hover td { background: rgba(255,255,255,0.03); }</p>
+<p class="p1">.light-table th { background: rgba(0,197,102,0.1); color: #006633; }</p>
+<p class="p1">.light-table td { color: #2a3f5f; border-color: #d0dff0; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* TAGS */</p>
+<p class="p1">.tag { display: inline-block; padding: 2px 9px; border-radius: 10px; font-size: 10px; font-weight: 700; }</p>
+<p class="p1">.tag-green<span class="Apple-converted-space">  </span>{ background: rgba(0,197,102,0.2); color: #00C566; }</p>
+<p class="p1">.tag-orange { background: rgba(255,160,50,0.2); color: #ffa032; }</p>
+<p class="p1">.tag-purple { background: rgba(123,104,238,0.2); color: #7B68EE; }</p>
+<p class="p1">.tag-red<span class="Apple-converted-space">    </span>{ background: rgba(255,80,80,0.2); color: #ff6b6b; }</p>
+<p class="p1">.tag-blue <span class="Apple-converted-space">  </span>{ background: rgba(100,170,255,0.2); color: #64aaff; }</p>
+<p class="p1">.tag-grey <span class="Apple-converted-space">  </span>{ background: rgba(143,168,200,0.2); color: #8fa8c8; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* LAYOUT */</p>
+<p class="p1">.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }</p>
+<p class="p1">.three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }</p>
+<p class="p1">.col-3-2 { display: grid; grid-template-columns: 3fr 2fr; gap: 20px; }</p>
+<p class="p1">.col-2-3 { display: grid; grid-template-columns: 2fr 3fr; gap: 20px; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* CARDS */</p>
+<p class="p1">.card {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(255,255,255,0.05);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 1px solid rgba(255,255,255,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 12px; padding: 18px;</p>
+<p class="p1">}</p>
+<p class="p1">.card.green-b { border-color: #00C566; }</p>
+<p class="p1">.card.orange-b { border-color: #ffa032; }</p>
+<p class="p1">.card.red-b { border-color: #ff6b6b; }</p>
+<p class="p1">.card.purple-b { border-color: #7B68EE; }</p>
+<p class="p1">.card.light-card { background: #FFFFFF; border-color: #d0dff0; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* ALERTS */</p>
+<p class="p1">.alert {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 9px; padding: 12px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 12px; margin-top: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: flex; gap: 10px; align-items: flex-start;</p>
+<p class="p1">}</p>
+<p class="p1">.alert-warn { background: rgba(255,160,50,0.1); border: 1px solid rgba(255,160,50,0.4); color: #ffa032; }</p>
+<p class="p1">.alert-ok <span class="Apple-converted-space">  </span>{ background: rgba(0,197,102,0.1); border: 1px solid rgba(0,197,102,0.4); color: #00C566; }</p>
+<p class="p1">.alert-info { background: rgba(123,104,238,0.1); border: 1px solid rgba(123,104,238,0.4); color: #7B68EE; }</p>
+<p class="p1">.alert-icon { font-size: 16px; flex-shrink: 0; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* PROGRESS BAR */</p>
+<p class="p1">.bar-wrap { margin-top: 8px; display: flex; flex-direction: column; gap: 8px; }</p>
+<p class="p1">.bar-row { display: flex; align-items: center; gap: 10px; }</p>
+<p class="p1">.bar-lbl { width: 130px; font-size: 11px; font-weight: 600; color: #d0dff0; flex-shrink: 0; }</p>
+<p class="p1">.bar-lbl.sm { width: 80px; font-size: 10px; }</p>
+<p class="p1">.bar-track { flex: 1; height: 24px; background: rgba(255,255,255,0.06); border-radius: 6px; overflow: hidden; }</p>
+<p class="p1">.bar-fill { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 8px; font-size: 11px; font-weight: 700; color: #0A1628; }</p>
+<p class="p1">.bar-val { width: 80px; text-align: right; font-size: 11px; font-weight: 700; color: #00C566; flex-shrink: 0; }</p>
+<p class="p1">.bar-val.or { color: #ffa032; }</p>
+<p class="p1">.bar-val.pu { color: #7B68EE; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* CITY ROW */</p>
+<p class="p1">.city-bar-wrap { display: flex; flex-direction: column; gap: 7px; margin-top: 10px; }</p>
+<p class="p1">.city-row { display: flex; align-items: center; gap: 8px; }</p>
+<p class="p1">.city-name { width: 110px; font-size: 11px; font-weight: 600; color: #d0dff0; flex-shrink: 0; }</p>
+<p class="p1">.city-track { flex: 1; height: 22px; background: rgba(255,255,255,0.06); border-radius: 5px; overflow: hidden; }</p>
+<p class="p1">.city-fill { height: 100%; border-radius: 5px; display: flex; align-items: center; padding-left: 8px; font-size: 10px; font-weight: 700; color: #0A1628; }</p>
+<p class="p1">.city-pct { width: 70px; text-align: right; font-size: 10px; color: #8fa8c8; flex-shrink: 0; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* FORECAST BOX */</p>
+<p class="p1">.forecast-box {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(0,197,102,0.08);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 1px solid rgba(0,197,102,0.3);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 10px; padding: 16px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* COVER */</p>
+<p class="p1">.cover-logo { font-size: 20px; font-weight: 800; color: #00C566; margin-bottom: 40px; }</p>
+<p class="p1">.cover-content { flex: 1; display: flex; flex-direction: column; justify-content: center; }</p>
+<p class="p1">.cover-stats { display: flex; gap: 28px; margin-top: 36px; }</p>
+<p class="p1">.cover-stat { border-left: 3px solid #00C566; padding-left: 14px; }</p>
+<p class="p1">.cover-stat .num { font-size: 26px; font-weight: 800; color: #00C566; }</p>
+<p class="p1">.cover-stat .lbl { font-size: 11px; color: #8fa8c8; margin-top: 2px; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* SMALL */</p>
+<p class="p1">.small { font-size: 10px; color: #8fa8c8; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* CONTEXT BOX */</p>
+<p class="p1">.context-box {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(10,22,40,0.6);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 1px solid rgba(255,255,255,0.12);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 10px; padding: 14px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 12px; color: #d0dff0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* SCENARIO TABLE */</p>
+<p class="p1">.scenario-row-highlight { background: rgba(0,197,102,0.08); }</p>
+<p class="p1">.scenario-row-warn { background: rgba(255,160,50,0.06); }</p>
+<p class="p2"><br></p>
+<p class="p1">/* SCROLL */</p>
+<p class="p1">.tbl-scroll { overflow-y: auto; max-height: 300px; }</p>
+<p class="p1">.tbl-scroll::-webkit-scrollbar { width: 3px; }</p>
+<p class="p1">.tbl-scroll::-webkit-scrollbar-thumb { background: #00C566; border-radius: 2px; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* CLOSING */</p>
+<p class="p1">.closing-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }</p>
+<p class="p1">.closing-big { font-size: 44px; font-weight: 800; line-height: 1.2; }</p>
+<p class="p1">.closing-big span { color: #00C566; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* light overrides */</p>
+<p class="p1">.bg-light .label { color: #00C566; }</p>
+<p class="p1">.bg-light .subtitle { color: #4a6080; }</p>
+<p class="p1">.bg-light td { color: #2a3f5f; border-color: #d0dff0; }</p>
+<p class="p1">.bg-light th { background: rgba(0,197,102,0.1); color: #006633; }</p>
+<p class="p1">.bg-light .stat-label { color: #4a6080; }</p>
+<p class="p1">.bg-light .card { background: #FFFFFF; border-color: #d0dff0; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* ASSUMPTION BOX */</p>
+<p class="p1">.assumption-row {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: flex; align-items: center; gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 10px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(255,255,255,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 8px; margin-bottom: 6px;</p>
+<p class="p1">}</p>
+<p class="p1">.assumption-row .a-label { font-size: 12px; font-weight: 700; color: #FFFFFF; width: 200px; flex-shrink: 0; }</p>
+<p class="p1">.assumption-row .a-val { font-size: 13px; font-weight: 800; color: #00C566; }</p>
+<p class="p1">.assumption-row .a-note { font-size: 11px; color: #8fa8c8; margin-left: auto; }</p>
+<p class="p2"><br></p>
+<p class="p1">/* GAP indicator */</p>
+<p class="p1">.gap-bar { height: 8px; border-radius: 4px; background: rgba(255,255,255,0.08); position: relative; overflow: hidden; margin-top: 4px; }</p>
+<p class="p1">.gap-fill { height: 100%; border-radius: 4px; }</p>
+<p class="p1">.gap-covered { background: #00C566; }</p>
+<p class="p1">.gap-uncovered { background: #ff6b6b; }</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="presentation"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 1 — COVER</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-dark active" id="s1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="cover-logo"&gt;▶ DeepL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="cover-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="label"&gt;2026 · TRAVEL &amp; EXPENSE · CFO REQUEST&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Global Hotel Demand&lt;br&gt;Forecast 2026&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="subtitle"&gt;Building the demand model Chris requested — how many nights do we need,&lt;br&gt;where, and how many are already covered by contracts?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="cover-stats"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cover-stat"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="num"&gt;1,100→1,300&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lbl"&gt;FTE range used (CFO assumption)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cover-stat"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="num"&gt;6.8&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lbl"&gt;Actual nights per traveller (3yr avg)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cover-stat"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="num"&gt;~7,500&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lbl"&gt;Projected 2026 nights (realistic)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cover-stat"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="num"&gt;~35%&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lbl"&gt;Currently under contract coverage&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="small" style="margin-top:auto;"&gt;Prepared by Zarrin Hasanova · Travel &amp; Expense Specialist · Finance · DeepL SE · Follow-up to CFO email — April 2026&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 2 — CFO'S REQUEST</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-light" id="s2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal dark-badge"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="label dk"&gt;CONTEXT — WHY THIS REPORT EXISTS&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="dk"&gt;Chris's Request — What We're Answering&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="subtitle dk"&gt;Responding directly to the CFO email of April 2026&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="two-col" style="margin-top:16px;flex:1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card light-card" style="padding:20px;border-left:4px solid #00C566;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:11px;font-weight:700;color:#006633;margin-bottom:10px;"&gt;📧 CFO EMAIL — CHRIS (APRIL 2026)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p style="color:#2a3f5f;font-size:13px;font-style:italic;line-height:1.8;"&gt;"To determine how we go forwards in terms of securing additional hotels, I think it would be useful to have a &lt;strong style='color:#0A1628;'&gt;global view of DeepL's demand in 2026&lt;/strong&gt; for the expected number of nights.&lt;br&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>You'll need to make some assumptions here, i.e. &lt;strong style='color:#0A1628;'&gt;1,100 FTE which increases to say 1,300 FTE by year end, travel 3 days per year, split that out by location&lt;/strong&gt;...then you can see how many more nights we need given hotel minimum night clauses."&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="alert alert-info" style="margin-top:14px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="alert-icon"&gt;💡&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;This report does the maths Chris requested — but goes one step further. Rather than using only the 3 nights/FTE assumption, we also show what our &lt;strong&gt;actual historical ratio&lt;/strong&gt; says. The difference is significant and changes the contracting priority.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="display:flex;flex-direction:column;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:12px;font-weight:700;color:#006633;margin-bottom:6px;"&gt;WHAT THIS REPORT ANSWERS&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card light-card" style="padding:14px;border-left:3px solid #00C566;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:13px;font-weight:700;color:#0A1628;margin-bottom:4px;"&gt;1. How many nights will DeepL need in 2026?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:12px;color:#4a6080;"&gt;Using CFO's 1,100–1,300 FTE assumption × two scenarios&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card light-card" style="padding:14px;border-left:3px solid #7B68EE;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:13px;font-weight:700;color:#0A1628;margin-bottom:4px;"&gt;2. How does that split by city?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:12px;color:#4a6080;"&gt;Using historical city mix percentages from Navan data&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card light-card" style="padding:14px;border-left:3px solid #ffa032;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:13px;font-weight:700;color:#0A1628;margin-bottom:4px;"&gt;3. How many nights are already contracted?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:12px;color:#4a6080;"&gt;Mapping projected demand against signed contract minimums&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card light-card" style="padding:14px;border-left:3px solid #ff6b6b;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:13px;font-weight:700;color:#0A1628;margin-bottom:4px;"&gt;4. Where is the remaining gap — and what's it worth?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:12px;color:#4a6080;"&gt;Uncontracted nights × avg rate × realistic discount = savings opportunity&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card light-card" style="padding:14px;border-left:3px solid #64aaff;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:13px;font-weight:700;color:#0A1628;margin-bottom:4px;"&gt;5. Which hotels should we prioritise next?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:12px;color:#4a6080;"&gt;Ranking by gap size, city, and Navan compatibility&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 3 — ASSUMPTIONS</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-dark" id="s3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="label"&gt;METHODOLOGY&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Our Assumptions — Transparent &amp; Documented&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="subtitle"&gt;Two scenarios: CFO's conservative estimate vs. our data-driven calculation&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="two-col" style="margin-top:16px;flex:1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:12px;font-weight:700;color:#00C566;margin-bottom:10px;"&gt;SCENARIO A — CFO ASSUMPTION (Conservative)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="assumption-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-label"&gt;FTE (average 2026)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-val"&gt;1,200&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-note"&gt;Mid-point of 1,100–1,300&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="assumption-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-label"&gt;% who travel (hotel)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-val"&gt;~55%&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-note"&gt;Not all FTE travel overnight&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="assumption-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-label"&gt;Nights per traveller&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-val"&gt;3.0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-note"&gt;As requested by Chris&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="assumption-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-label"&gt;Projected total nights&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-val" style="font-size:20px;"&gt;~3,600&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-note"&gt;1,200 × 3 = 3,600&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="assumption-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-label"&gt;Projected total spend&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-val"&gt;~€0.93M&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-note"&gt;At €259/night (2026 YTD rate)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:12px;font-weight:700;color:#ffa032;margin:14px 0 10px;"&gt;SCENARIO B — DATA-DRIVEN (Realistic)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="assumption-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-label"&gt;Historical nights/traveller&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-val"&gt;6.8&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-note"&gt;3yr average from Navan&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="assumption-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-label"&gt;Unique travellers (est.)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-val"&gt;~1,100&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-note"&gt;Based on 2025: 813 of ~950 FTE travelled&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="assumption-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-label"&gt;Projected total nights&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-val" style="font-size:20px;color:#ffa032;"&gt;~7,480&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-note"&gt;1,100 × 6.8 = 7,480&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="assumption-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-label"&gt;Projected total spend&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-val" style="color:#ffa032;"&gt;~€1.94M&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="a-note"&gt;At €259/night (2026 YTD rate)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="display:flex;flex-direction:column;gap:14px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card green-b" style="padding:20px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:12px;font-weight:700;color:#00C566;margin-bottom:10px;"&gt;📊 HISTORICAL NIGHTS PER TRAVELLER — ACTUAL DATA&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;th&gt;Year&lt;/th&gt;&lt;th&gt;Nights&lt;/th&gt;&lt;th&gt;Unique Travellers&lt;/th&gt;&lt;th&gt;Nights/Traveller&lt;/th&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;2023&lt;/td&gt;&lt;td&gt;3,899&lt;/td&gt;&lt;td&gt;588&lt;/td&gt;&lt;td&gt;&lt;strong style="color:#00C566;"&gt;6.6&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;2024&lt;/td&gt;&lt;td&gt;6,757&lt;/td&gt;&lt;td&gt;900&lt;/td&gt;&lt;td&gt;&lt;strong style="color:#00C566;"&gt;7.5&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;2025&lt;/td&gt;&lt;td&gt;5,067&lt;/td&gt;&lt;td&gt;813&lt;/td&gt;&lt;td&gt;&lt;strong style="color:#00C566;"&gt;6.2&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr style="background:rgba(0,197,102,0.08);"&gt;&lt;td&gt;&lt;strong&gt;3yr avg&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;td&gt;&lt;strong style="color:#00C566;font-size:15px;"&gt;6.8&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="alert alert-warn"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="alert-icon"&gt;⚠️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;strong&gt;Key finding:&lt;/strong&gt; Chris's 3 nights/FTE assumption is less than half our actual ratio. Real demand could be &lt;strong&gt;2× higher&lt;/strong&gt; than the conservative estimate. This makes the case for securing more contracts even stronger — not weaker.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card" style="padding:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:12px;font-weight:700;color:#00C566;margin-bottom:8px;"&gt;2026 YTD VALIDATION (Jan 1 – Apr 7)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="text-align:center;padding:10px;background:rgba(0,197,102,0.08);border-radius:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:18px;font-weight:800;color:#00C566;"&gt;1,613&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Nights in 3.5 months&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="text-align:center;padding:10px;background:rgba(0,197,102,0.08);border-radius:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:18px;font-weight:800;color:#00C566;"&gt;~5,530&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Annualised pace&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="small" style="margin-top:8px;"&gt;YTD pace supports Scenario B — demand is tracking well above the conservative 3,600 estimate&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 4 — CITY SPLIT</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-light" id="s4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal dark-badge"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="label dk"&gt;STEP 2 — SPLIT BY LOCATION&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="dk"&gt;Projected 2026 Nights by City&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="subtitle dk"&gt;Using historical city mix × two demand scenarios — Chris's request answered&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="two-col" style="margin-top:14px;flex:1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#006633;margin-bottom:8px;"&gt;HISTORICAL CITY MIX (2025 BASELINE — BEST FULL YEAR)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table class="light-table"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;th&gt;City&lt;/th&gt;&lt;th&gt;2025 %&lt;/th&gt;&lt;th&gt;2025 Nights&lt;/th&gt;&lt;th&gt;Avg Rate&lt;/th&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;🇩🇪 Cologne&lt;/td&gt;&lt;td&gt;44.8%&lt;/td&gt;&lt;td&gt;1,877&lt;/td&gt;&lt;td&gt;€141&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;🇬🇧 London&lt;/td&gt;&lt;td&gt;18.4%&lt;/td&gt;&lt;td&gt;771&lt;/td&gt;&lt;td&gt;€309&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;🇩🇪 Berlin&lt;/td&gt;&lt;td&gt;12.9%&lt;/td&gt;&lt;td&gt;539&lt;/td&gt;&lt;td&gt;€174&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;🇯🇵 Tokyo&lt;/td&gt;&lt;td&gt;8.2%&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;td&gt;€285&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;🇳🇱 Amsterdam&lt;/td&gt;&lt;td&gt;6.6%&lt;/td&gt;&lt;td&gt;278&lt;/td&gt;&lt;td&gt;€271&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;🇰🇷 Seoul&lt;/td&gt;&lt;td&gt;3.2%&lt;/td&gt;&lt;td&gt;132&lt;/td&gt;&lt;td&gt;€221&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;🇺🇸 Austin&lt;/td&gt;&lt;td&gt;2.3%&lt;/td&gt;&lt;td&gt;95&lt;/td&gt;&lt;td&gt;€276&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;🇺🇸 New York&lt;/td&gt;&lt;td&gt;1.4%&lt;/td&gt;&lt;td&gt;60&lt;/td&gt;&lt;td&gt;€378&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;🇩🇪 Munich&lt;/td&gt;&lt;td&gt;2.2%&lt;/td&gt;&lt;td&gt;90&lt;/td&gt;&lt;td&gt;€186&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="alert" style="background:rgba(100,170,255,0.08);border:1px solid rgba(100,170,255,0.3);color:#64aaff;margin-top:10px;font-size:11px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="alert-icon"&gt;📌&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;Note: 2026 YTD shows London already at 32% — overtaking Cologne. The 2025 mix is used as base but London projections should be treated as conservative.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#006633;margin-bottom:8px;"&gt;2026 PROJECTED NIGHTS BY CITY — BOTH SCENARIOS&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table class="light-table"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;City&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Scenario A&lt;br&gt;(3,600 nights)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Scenario B&lt;br&gt;(7,480 nights)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Contract?&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇩🇪 Cologne&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;1,613&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;3,351&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ Active&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇬🇧 London&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;663&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;1,376&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ Active&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇩🇪 Berlin&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;464&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;965&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ Numa&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇯🇵 Tokyo&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;295&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;614&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇳🇱 Amsterdam&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;238&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;494&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;🔄 NH signed&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇰🇷 Seoul&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;115&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;240&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇺🇸 Austin&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;83&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;172&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇺🇸 New York&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;50&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;104&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇩🇪 Munich&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;79&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;165&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr style="background:rgba(0,197,102,0.05);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;TOTAL&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;3,600&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;7,480&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 5 — CONTRACT COVERAGE GAP</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-dark" id="s5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="label"&gt;STEP 3 — CONTRACT COVERAGE ANALYSIS&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;How Many Nights Are Covered by Contracts?&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="subtitle"&gt;Mapping projected demand against signed contract minimums by city&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="two-col" style="margin-top:14px;flex:1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:10px;"&gt;CONTRACT COVERAGE vs. PROJECTED DEMAND (Scenario B — 7,480 nights)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;City&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Projected&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Contract Min&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Contracted %&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Gap (uncontracted)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇩🇪 Cologne&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;3,351&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;1,150&lt;br&gt;&lt;span class="small"&gt;AMERON 1,000 + Ruby 150&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;34%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td style="color:#ffa032;font-weight:700;"&gt;2,201 nights&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇬🇧 London&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;1,376&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;80&lt;br&gt;&lt;span class="small"&gt;Rathbone 80 (Resident: none req)&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;~30%*&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td style="color:#ffa032;font-weight:700;"&gt;~963 unfix'd&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇩🇪 Berlin&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;965&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;~150&lt;br&gt;&lt;span class="small"&gt;Numa EU (no hard min)&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;15%+&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td style="color:#ffa032;font-weight:700;"&gt;~815 nights&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇳🇱 Amsterdam&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;494&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;~200&lt;br&gt;&lt;span class="small"&gt;NH City €261 fixed&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;40%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td style="color:#ffa032;font-weight:700;"&gt;~294 nights&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇯🇵 Tokyo&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;614&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;0&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;0%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td style="color:#ff6b6b;font-weight:700;"&gt;614 nights&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;🇺🇸 Austin / NY&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;276&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;0&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;0%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td style="color:#ff6b6b;font-weight:700;"&gt;276 nights&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr style="background:rgba(0,197,102,0.08);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;TOTAL&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;7,480&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;~1,580&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong style="color:#ffa032;"&gt;~21%&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td style="color:#ff6b6b;font-weight:800;font-size:15px;"&gt;~5,900 nights&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="small" style="margin-top:6px;"&gt;* Resident Hotels has no volume minimum — rates apply to all bookings. Coverage estimated at ~30% of London nights using Resident + Rathbone.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="display:flex;flex-direction:column;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:4px;"&gt;COVERAGE GAP BY CITY (Scenario B)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="bar-wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bar-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-lbl"&gt;Cologne&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-track"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="display:flex;height:100%;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bar-fill gap-covered" style="width:34%;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bar-fill gap-uncovered" style="width:66%;background:#ffa032;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-val or"&gt;66% gap&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bar-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-lbl"&gt;London&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-track"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="display:flex;height:100%;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bar-fill gap-covered" style="width:30%;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bar-fill" style="width:70%;background:#ffa032;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-val or"&gt;70% gap&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bar-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-lbl"&gt;Berlin&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-track"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="display:flex;height:100%;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bar-fill gap-covered" style="width:16%;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bar-fill" style="width:84%;background:#ff6b6b;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-val" style="color:#ff6b6b;"&gt;84% gap&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bar-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-lbl"&gt;Amsterdam&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-track"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="display:flex;height:100%;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bar-fill gap-covered" style="width:40%;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bar-fill" style="width:60%;background:#ffa032;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-val or"&gt;60% gap&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bar-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-lbl"&gt;Tokyo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-track"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bar-fill" style="width:100%;background:#ff6b6b;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bar-val" style="color:#ff6b6b;"&gt;100% gap&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="forecast-box" style="margin-top:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:10px;"&gt;💰 FINANCIAL OPPORTUNITY OF UNCONTRACTED NIGHTS&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="text-align:center;padding:10px;background:rgba(0,0,0,0.2);border-radius:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:20px;font-weight:800;color:#ff6b6b;"&gt;~5,900&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Uncontracted nights (Scenario B)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="text-align:center;padding:10px;background:rgba(0,0,0,0.2);border-radius:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:20px;font-weight:800;color:#00C566;"&gt;~€230K&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Potential saving at 15% avg discount&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="small" style="margin-top:8px;"&gt;Calculated: 5,900 uncontracted nights × €259 avg rate × 15% discount&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="alert alert-warn"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="alert-icon"&gt;⚠️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;Even under Scenario A (3,600 nights), approximately &lt;strong&gt;2,020 nights remain uncontracted&lt;/strong&gt; — representing ~€78K in unrealised savings at a 15% discount rate.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 6 — COLOGNE DEEP DIVE</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-mid" id="s6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="label"&gt;CITY FOCUS — COLOGNE 🇩🇪&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Cologne — Our Largest Market, Partially Covered&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="subtitle"&gt;1,000+ nights contracted — but 2,000+ still unprotected even at minimum headcount&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="stat-grid stat-grid-4" style="margin-top:14px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card green"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-num"&gt;~3,351&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-label"&gt;Projected 2026 nights (Scenario B)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card green"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-num"&gt;1,150&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-label"&gt;Contracted minimum nights (AMERON + Ruby)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card" style="border-color:#ff6b6b;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-num" style="color:#ff6b6b;"&gt;~2,201&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-label"&gt;Uncontracted nights remaining&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card" style="border-color:#ffa032;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-num or"&gt;€141&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-label"&gt;Avg rate — lowest of all cities&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="two-col" style="margin-top:16px;flex:1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:10px;"&gt;ACTIVE COLOGNE CONTRACTS&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;th&gt;Hotel&lt;/th&gt;&lt;th&gt;Type&lt;/th&gt;&lt;th&gt;Rate&lt;/th&gt;&lt;th&gt;Min&lt;/th&gt;&lt;th&gt;Status&lt;/th&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;AMERON Köln Hotel Regent&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;Fixed&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;€126–€136/night&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;1,000 nights&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ Active&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;Ruby Ella Hotel Cologne&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-purple"&gt;BAR −15%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;−15% off Flex&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;150 nights&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ Active&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Steigenberger Hotel Köln&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Market rate €155–183&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ No contract&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;B&amp;B Hotel Köln-Ehrenfeld&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Market rate €100–116&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ Declined (5%)&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Pullman Cologne&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Market rate €182–277&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ No contract&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="alert alert-ok" style="margin-top:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="alert-icon"&gt;✅&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;AMERON contract proved its value: without it Jan–Feb 2026, we paid &lt;strong&gt;€184/night&lt;/strong&gt; vs contracted &lt;strong&gt;€134/night&lt;/strong&gt; — €50 more per night on 1,076+ annual nights = &lt;strong&gt;€53,800 avoidable cost.&lt;/strong&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="display:flex;flex-direction:column;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card green-b"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:8px;"&gt;🎯 COLOGNE CONTRACTING PRIORITIES&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:flex;flex-direction:column;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="background:rgba(0,197,102,0.08);padding:10px;border-radius:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:12px;font-weight:700;"&gt;Priority 1: Steigenberger Hotel Köln&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:11px;color:#8fa8c8;margin-top:3px;"&gt;115 nights booked in 2025 · avg €155 · Steigenberger/H World group · Navan compatible&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="background:rgba(255,160,50,0.08);padding:10px;border-radius:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:12px;font-weight:700;"&gt;Priority 2: Pullman Cologne (Accor)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:11px;color:#8fa8c8;margin-top:3px;"&gt;68 nights in 2024 · avg €182 · Accor group (no own portal issue if booked via GDS)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="background:rgba(100,170,255,0.08);padding:10px;border-radius:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:12px;font-weight:700;"&gt;Monitor: NH Collection Köln Mediapark&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:11px;color:#8fa8c8;margin-top:3px;"&gt;Already signed at €134 fixed · growing volume · confirm Navan loading&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:8px;"&gt;📊 COLOGNE SAVINGS SUMMARY&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;th&gt;Scenario&lt;/th&gt;&lt;th&gt;Nights&lt;/th&gt;&lt;th&gt;Contracted&lt;/th&gt;&lt;th&gt;Gap&lt;/th&gt;&lt;th&gt;Est. Saving on Gap*&lt;/th&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;Conservative (A)&lt;/td&gt;&lt;td&gt;1,613&lt;/td&gt;&lt;td&gt;1,150&lt;/td&gt;&lt;td&gt;463&lt;/td&gt;&lt;td&gt;~€9,800&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr style="background:rgba(0,197,102,0.06);"&gt;&lt;td&gt;Realistic (B)&lt;/td&gt;&lt;td&gt;3,351&lt;/td&gt;&lt;td&gt;1,150&lt;/td&gt;&lt;td&gt;2,201&lt;/td&gt;&lt;td&gt;&lt;strong style="color:#00C566;"&gt;~€46,500&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="small" style="margin-top:6px;"&gt;*Calculated: gap nights × €141 avg rate × 15% discount&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 7 — LONDON DEEP DIVE</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-light" id="s7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal dark-badge"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="label dk"&gt;CITY FOCUS — LONDON 🇬🇧&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="dk"&gt;London — Fastest Growing, Highest Rate, Most Complex&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="subtitle dk"&gt;32% of 2026 nights YTD · avg €309/night · most expensive uncontracted gap&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="stat-grid stat-grid-4" style="margin-top:14px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card light"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-num dk"&gt;~1,376&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-label dk"&gt;Projected 2026 nights (Scenario B)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card light"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-num" style="color:#00C566;"&gt;€309&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-label dk"&gt;Avg nightly rate — highest city&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card light"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-num" style="color:#7B68EE;"&gt;4&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-label dk"&gt;Active contracts (Resident ×3 + Rathbone)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card light"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-num" style="color:#ffa032;"&gt;~€300K&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-label dk"&gt;Projected annual spend at €259+ rate&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="two-col" style="margin-top:16px;flex:1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#006633;margin-bottom:8px;"&gt;ACTIVE LONDON CONTRACTS&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table class="light-table"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;th&gt;Hotel&lt;/th&gt;&lt;th&gt;Type&lt;/th&gt;&lt;th&gt;Rate&lt;/th&gt;&lt;th&gt;Min&lt;/th&gt;&lt;th&gt;Status&lt;/th&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;The Resident (Soho/Victoria/CG)&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-purple"&gt;BAR −20%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;−20% flexible / −20% APR&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;None&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ Active&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;The Rathbone Hotel, Fitzrovia&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;Fixed&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;£240–£540 inc VAT&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;80 nights&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ Active&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Radisson Blu Bloomsbury&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-purple"&gt;BAR −18%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;−18% BAR&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;TBD&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;🔄 In Progress&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Radisson Blu Tottenham Ct Rd&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;Fixed&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;£190–£330&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-blue"&gt;📥 Uploaded Navan&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Numa London Bloomsbury&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-purple"&gt;BAR −20%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;£150–170 + VAT (no fixed yet)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;TBD&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;🔄 Waiting&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;The Z Hotel (TCR + Soho)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-purple"&gt;BAR −10%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;−10% BAR&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-blue"&gt;📥 Uploaded Navan&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="display:flex;flex-direction:column;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card light-card" style="padding:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:11px;font-weight:700;color:#006633;margin-bottom:10px;"&gt;💰 LONDON SAVINGS POTENTIAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;table class="light-table"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;th&gt;Scenario&lt;/th&gt;&lt;th&gt;Projected Nights&lt;/th&gt;&lt;th&gt;Spend at €309&lt;/th&gt;&lt;th&gt;Saving at 20%&lt;/th&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;Conservative (A)&lt;/td&gt;&lt;td&gt;663&lt;/td&gt;&lt;td&gt;€205K&lt;/td&gt;&lt;td&gt;~€41K&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr style="background:rgba(0,197,102,0.05);"&gt;&lt;td&gt;&lt;strong&gt;Realistic (B)&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;1,376&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;€425K&lt;/td&gt;&lt;td&gt;&lt;strong style="color:#006633;"&gt;~€85K&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="small" style="margin-top:6px;"&gt;Assumes 20% average discount across all contracted London bookings&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card light-card" style="padding:16px;border-left:3px solid #ffa032;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:12px;font-weight:700;color:#0A1628;margin-bottom:8px;"&gt;⚠️ GROUP BOOKING GAP — CRITICAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p style="font-size:12px;color:#4a6080;"&gt;Our London onboardings happen monthly. Group bookings (5+ rooms at Resident, 6+ at Rathbone) require &lt;strong style="color:#0A1628;"&gt;separate group agreements&lt;/strong&gt; not covered by individual corporate rates. Without group terms, bulk reservations are priced case-by-case — potentially above our contracted rate.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:10px;padding:8px 12px;background:rgba(255,160,50,0.08);border-radius:6px;font-size:11px;color:#c07000;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>🎯 &lt;strong&gt;Action needed:&lt;/strong&gt; Finalise group agreement with The Resident Hotels and The Rathbone before next London onboarding cycle</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card light-card" style="padding:14px;border-left:3px solid #00C566;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:11px;font-weight:700;color:#006633;margin-bottom:6px;"&gt;📍 NEW OFFICE NOTE&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p style="font-size:11px;color:#4a6080;"&gt;London office moves to 17 Newman Street (W1T 1PD) in May 2026. All contracted hotels (Rathbone 4 min walk, Resident 8 min walk, Numa Bloomsbury 14 min walk) remain suitable for the new location.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 8 — AMSTERDAM + OTHER CITIES</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-dark" id="s8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="label"&gt;CITY FOCUS — AMSTERDAM 🇳🇱 + OTHER CITIES&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Amsterdam &amp; Beyond — Contracting Strategy&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="subtitle"&gt;Amsterdam demand shifted due to office relocation · Tokyo, Seoul, Austin remain uncontracted&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="two-col" style="margin-top:14px;flex:1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:8px;"&gt;🇳🇱 AMSTERDAM — CURRENT STATUS&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;th&gt;Hotel&lt;/th&gt;&lt;th&gt;Rate&lt;/th&gt;&lt;th&gt;Status&lt;/th&gt;&lt;th&gt;Est. Saving/yr&lt;/th&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;strong&gt;NH City Centre Amsterdam&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;€261 fixed&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ Signed&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;~€2,000&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Hotel Mercier&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;−20% BAR&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;⚖️ Legal Check&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;~€746&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;The Hoxton Amsterdam&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;−12% BAR · €307–343&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;🔄 In Progress&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;~€2,438&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;NH City Centre (add'l branch)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;TBD&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tag tag-purple"&gt;💬 Early Stage&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;TBD&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="alert alert-warn" style="margin-top:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="alert-icon"&gt;⚠️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;strong&gt;NL VAT increase (9%→21%):&lt;/strong&gt; Amsterdam hotel costs rose across all bookings from Jan 2026. NH City Centre at €261 fixed is already a good deal given this market shift. Closing Hoxton and Mercier before rates rise further is urgent.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin:14px 0 8px;"&gt;AMSTERDAM DEMAND SHIFT — 2025 vs 2026&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;th&gt;Metric&lt;/th&gt;&lt;th&gt;2025 (Zoku-centric)&lt;/th&gt;&lt;th&gt;2026 (New office)&lt;/th&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Top hotel&lt;/td&gt;&lt;td&gt;Zoku Amsterdam (126 nights)&lt;/td&gt;&lt;td&gt;NH City Centre (signed)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Avg rate&lt;/td&gt;&lt;td&gt;€271&lt;/td&gt;&lt;td&gt;~€290+ (VAT impact)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Projected nights&lt;/td&gt;&lt;td&gt;278&lt;/td&gt;&lt;td&gt;~494 (Scenario B)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Zoku contract&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;td&gt;❌ Declined (office moved)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="display:flex;flex-direction:column;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:4px;"&gt;🌍 UNCONTRACTED CITIES — PRIORITY RANKING&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card orange-b" style="padding:14px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:flex;justify-content:space-between;align-items:flex-start;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:13px;font-weight:700;"&gt;🇯🇵 Tokyo — Priority 1&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:11px;color:#8fa8c8;margin-top:4px;"&gt;345 nights · €98K spend · €285 avg rate · 0% contracted&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:11px;color:#8fa8c8;margin-top:2px;"&gt;Top hotel: Daiichi Hotel Tokyo (43 nights 2025)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="text-align:right;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:16px;font-weight:800;color:#ffa032;"&gt;~€15K&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Saving at 15% (Scenario B)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:8px;font-size:11px;color:#ffa032;"&gt;⚠️ Major chains dominate Tokyo — requires direct approach to Villa Fontaine or Daiichi&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card" style="padding:14px;border-color:#7B68EE;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:flex;justify-content:space-between;align-items:flex-start;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:13px;font-weight:700;"&gt;🇰🇷 Seoul — Priority 2&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:11px;color:#8fa8c8;margin-top:4px;"&gt;132 nights · €29K spend · €221 avg rate · 0% contracted&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:11px;color:#8fa8c8;margin-top:2px;"&gt;Top hotels: Novotel Ambassador, AC Hotel Gangnam&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="text-align:right;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:16px;font-weight:800;color:#7B68EE;"&gt;~€8K&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Saving at 15% (Scenario B)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card" style="padding:14px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:flex;justify-content:space-between;align-items:flex-start;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:13px;font-weight:700;"&gt;🇺🇸 Austin / New York — Priority 3&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:11px;color:#8fa8c8;margin-top:4px;"&gt;Austin: 95 nights · NY: 60 nights · avg €276–€378&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:11px;color:#8fa8c8;margin-top:2px;"&gt;Top: Aloft Austin, Moxy NYC (Marriott — portal issue)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="text-align:right;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:16px;font-weight:800;color:#8fa8c8;"&gt;~€6K&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Combined at 15% (Scenario B)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:6px;font-size:11px;color:#8fa8c8;"&gt;⚠️ Both dominated by Marriott properties — Navan compatibility challenge&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="forecast-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:6px;"&gt;COMBINED UNCONTRACTED CITY OPPORTUNITY&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;text-align:center;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:18px;font-weight:800;color:#ff6b6b;"&gt;~1,100&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Tokyo+Seoul+Austin+NY nights&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:18px;font-weight:800;color:#ffa032;"&gt;€285K&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Uncontracted spend (Scenario B)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:18px;font-weight:800;color:#00C566;"&gt;~€43K&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-size:10px;color:#8fa8c8;"&gt;Saving at 15% if contracted&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 9 — FULL SUMMARY TABLE</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-light" id="s9"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal dark-badge"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="label dk"&gt;COMPLETE PICTURE&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="dk"&gt;Global Demand Forecast Summary — 2026&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="subtitle dk"&gt;All cities · both scenarios · contract coverage · savings opportunity&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="tbl-scroll" style="margin-top:14px;flex:1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;table class="light-table"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;City&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Scenario A Nights&lt;br&gt;(CFO: 3/FTE)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Scenario B Nights&lt;br&gt;(Actual: 6.8)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Avg Rate&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Contracted Min&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Coverage %&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Gap Nights (B)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Saving on Gap*&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Contract Status&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Priority&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;🇩🇪 Cologne&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;1,613&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;3,351&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;€141&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;1,150&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;34%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td style="color:#cc4400;font-weight:700;"&gt;2,201&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~€46,500&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ 2 signed&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;Medium&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;🇬🇧 London&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;663&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;1,376&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;€309&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;80 + Resident (all)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;~30%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td style="color:#cc4400;font-weight:700;"&gt;~963&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~€89,500&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ 4 active&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;🔴 High&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;🇩🇪 Berlin&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;464&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;965&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;€174&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~150 (Numa)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;16%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td style="color:#cc4400;font-weight:700;"&gt;815&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~€21,300&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ Numa EU&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;Medium&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;🇯🇵 Tokyo&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;295&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;614&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;€285&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;0&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;0%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td style="color:#cc0000;font-weight:700;"&gt;614&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~€26,300&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;🔴 High&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;🇳🇱 Amsterdam&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;238&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;494&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;€271&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~200 (NH)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;40%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td style="color:#cc4400;font-weight:700;"&gt;294&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~€12,000&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-green"&gt;✅ NH signed&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;Medium&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;🇰🇷 Seoul&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;115&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;240&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;€221&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;0&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;0%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td style="color:#cc0000;font-weight:700;"&gt;240&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~€8,000&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-orange"&gt;Medium&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;🇺🇸 Austin&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;83&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;172&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;€276&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;0&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;0%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td style="color:#8fa8c8;font-weight:700;"&gt;172&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~€7,100&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-grey"&gt;Low&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;🇺🇸 New York&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;50&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;104&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;€378&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;0&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;0%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td style="color:#8fa8c8;font-weight:700;"&gt;104&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~€5,900&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-grey"&gt;Low&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;🇩🇪 Munich&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;79&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;165&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;€186&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;0&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;0%&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td style="color:#8fa8c8;font-weight:700;"&gt;165&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;~€4,600&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-red"&gt;❌ None&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;span class="tag tag-grey"&gt;Low&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr style="background:rgba(0,197,102,0.06);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;TOTAL&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;3,600&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;7,480&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;€209 avg&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong&gt;~1,580&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong style="color:#ffa032;"&gt;~21%&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong style="color:#ff6b6b;"&gt;~5,568&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;&lt;strong style="color:#00C566;"&gt;~€221K&lt;/strong&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;td&gt;—&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="small" style="margin-top:8px;"&gt;*Saving calculated: gap nights × city avg rate × 15% discount. Scenario B (realistic) used throughout.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ══════════════════════════════════</p>
+<p class="p1"><span class="Apple-converted-space">     </span>SLIDE 10 — MINIMUM NIGHT CLAUSES</p>
+<p class="p1">══════════════════════════════════ --&gt;</p>
+<p class="p1">&lt;div class="slide bg-mid" id="s10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="badge-internal"&gt;INTERNAL&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="label"&gt;CONTRACT MECHANICS — AS CHRIS REQUESTED&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Minimum Night Clauses — What They Mean in Practice&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="subtitle"&gt;Chris asked specifically about minimum night clauses. Here's how they affect our contracting decisions.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="divider"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="two-col" style="margin-top:14px;flex:1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="font-size:11px;font-weight:700;color:#00C566;margin-bottom:10px;"&gt;HOW MINIMUM CLAUSES WORK IN PRACTICE&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card green-b" style="margin-bottom:10px;padding:14px;"&gt;</p>
+</body>
+</html>
